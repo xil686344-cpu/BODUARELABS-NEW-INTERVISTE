@@ -4,6 +4,8 @@
 
 ![Interviste: transcripción dentro, preguntas y respuestas fuera](docs/screenshot-interviste-es.png)
 
+![Demo Interviste: graba, divide, reescucha, exporta — paso a paso](docs/demo-interviste-es.gif)
+
 Web app, tu **estudio local de entrevistas segmentadas**: pega la transcripción, divídela en preguntas y respuestas, corrige los roles, reescucha cada segmento, capítulos automáticos, exporta TXT para papel y SRT para vídeo. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones

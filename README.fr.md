@@ -4,6 +4,8 @@
 
 ![Interviste : transcription dedans, questions-réponses dehors](docs/screenshot-interviste-fr.png)
 
+![Démo Interviste : enregistrez, découpez, réécoutez, exportez — pas à pas](docs/demo-interviste-fr.gif)
+
 Web app, votre **studio local d’interviews segmentées** : collez la transcription brute, découpez-la en questions et réponses, corrigez les rôles, réécoutez chaque segment, chapitres automatiques, exportez en TXT pour le papier et en SRT pour la vidéo. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités

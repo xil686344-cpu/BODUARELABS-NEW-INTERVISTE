@@ -4,6 +4,8 @@
 
 ![Interviste: raw transcript in, segmented Q/A out](docs/screenshot-interviste-en.png)
 
+![Interviste demo: record, auto-split, replay, export — step by step](docs/demo-interviste-en.gif)
+
 Web app, your **local segmented-interview studio**: paste the raw transcript, auto-split it into questions and answers, fix roles, replay each segment, get automatic chapters, export TXT for print and SRT for video. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features

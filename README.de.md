@@ -4,6 +4,8 @@
 
 ![Interviste: Roh-Transkript rein, Frage-Antwort raus](docs/screenshot-interviste-de.png)
 
+![Interviste-Demo: aufnehmen, teilen, anhören, exportieren — Schritt für Schritt](docs/demo-interviste-de.gif)
+
 Web-App, dein **lokales Studio für segmentierte Interviews**: Roh-Transkript einfügen, automatisch in Fragen und Antworten teilen, Rollen korrigieren, jedes Segment anhören, automatische Kapitel, als TXT für Print und SRT für Video exportieren. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen

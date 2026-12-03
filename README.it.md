@@ -4,6 +4,8 @@
 
 ![Interviste: trascrizione grezza dentro, botta e risposta fuori](docs/screenshot-interviste-it.png)
 
+![Demo Interviste: registra, dividi, riascolta, esporta — passo passo](docs/demo-interviste-it.gif)
+
 Web app, il tuo **studio locale per interviste segmentate**: incolla la trascrizione grezza, dividila in automatico in domande e risposte, correggi i ruoli, riascolta ogni segmento, capitoli automatici, esporta TXT per la carta e SRT per il video. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
